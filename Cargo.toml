@@ -3,6 +3,11 @@ name = "nmk"
 version = "0.1.0"
 edition = "2021"
 description = "node_modules killer — locate every node_modules on disk via the NTFS MFT and delete them from a TUI"
+license = "MIT"
+repository = "https://github.com/Bahtya/node_modules_killer"
+homepage = "https://github.com/Bahtya/node_modules_killer"
+keywords = ["node_modules", "ntfs", "mft", "windows", "tui"]
+categories = ["command-line-utilities", "filesystem"]
 
 [dependencies]
 usn-journal-rs = "0.4"

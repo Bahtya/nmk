@@ -3,3 +3,4 @@
 # local test/debug artifacts
 *.log
 e2e.kdl
+/dist
